@@ -9,7 +9,7 @@ Project Structure: "Aero-Swarm AI"
 Repository Name: AeroSwarm-PBDL-Optimization
 
 text
-'''
+"""
 ├── 01_Airfoil_Design/         # GNN-based Shape Optimization
 │   ├── models/                # GNN (MessagePassing) architectures
 │   └── data/                  # NACA 0012 vs Diamond Airfoil comparisons
@@ -23,7 +23,7 @@ text
     ├── formation/             # V-Formation & Consensus logic
     └── collision/             # GNN-based avoidance force fields
 Use code with caution.
-'''
+"""
 
 📝 The README.md (The "Hook")
 Your README is your elevator pitch. Use these headings to guide a recruiter or collaborator:
